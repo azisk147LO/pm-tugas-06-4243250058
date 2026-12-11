@@ -1,6 +1,9 @@
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'data.dart';
+import 'halaman_daftar.dart';
+import 'halaman_detail.dart';
+import 'halaman_tentang.dart';
 
 void main() => runApp(const WisataSumutApp());
 
@@ -104,22 +107,4 @@ class KerangkaNavigasi extends StatelessWidget {
       ),
     );
   }
-}
-
-// --- PLACEHOLDER HALAMAN (Akan kita isi penuh di Batch 3) ---
-class HalamanDaftar extends StatelessWidget {
-  const HalamanDaftar({super.key});
-  @override
-  Widget build(BuildContext context) => Scaffold(body: Center(child: Text('Halaman Daftar (Loading...)')));
-}
-class HalamanDetail extends StatelessWidget {
-  const HalamanDetail({super.key, required this.destinasi});
-  final Destinasi? destinasi;
-  @override
-  Widget build(BuildContext context) => Scaffold(body: Center(child: Text('Halaman Detail (Loading...)')));
-}
-class HalamanTentang extends StatelessWidget {
-  const HalamanTentang({super.key});
-  @override
-  Widget build(BuildContext context) => Scaffold(body: Center(child: Text('Halaman Tentang (Loading...)')));
 }
